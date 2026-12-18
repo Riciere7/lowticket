@@ -1,3 +1,13 @@
+---
+title: LowTicket Radar
+emoji: 📡
+colorFrom: cyan
+colorTo: green
+sdk: docker
+app_port: 7860
+pinned: false
+---
+
 # LowTicket Radar
 
 Sistema local completo em Python para **minerar, validar, espionar funis/checkouts e dissecar criativos** de ofertas *low ticket* no **Brasil e na Europa** via Meta Ad Library (Apify), Playwright, FFmpeg e Gemini Flash.
