@@ -1,0 +1,24 @@
+# Environment & Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Local Database & Cache Data
+radar.db
+radar.db-shm
+radar.db-wal
+cache/apify/*.json
+cache/videos/*
+!cache/apify/.gitkeep
+!cache/videos/.gitkeep
+
+# IDE
+.vscode/
+.idea/
